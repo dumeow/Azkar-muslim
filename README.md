@@ -1,2 +1,1 @@
-# Azkar-muslim
-D
+https://dumeow.github.io/Azkar-muslim/
