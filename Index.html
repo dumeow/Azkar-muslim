@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>أذكار المسلم</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Tajawal:wght@500;700&display=swap">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="hero">
+    <img src="moon.svg" alt="هلال ونجمة" class="logo">
+    <h1>أذكار المسلم</h1>
+    <p class="ayah">أَلَا بِذِكْرِ اللَّهِ تَطْمَئِنُّ الْقُلُوبُ</p>
+    <button id="msgBtn">رسالة اليوم</button>
+  </header>
+
+  <main>
+    <nav class="tabs">
+      <button class="tab active" data-target="daily">الصباح والمساء</button>
+      <button class="tab" data-target="prayer">بعد الصلاة</button>
+    </nav>
+
+    <section id="daily" class="panel active">
+      <article class="dhikr" data-count="3">
+        <p>بِسْمِ اللَّهِ الَّذِي لَا يَضُرُّ مَعَ اسْمِهِ شَيْءٌ فِي الْأَرْضِ وَلَا فِي السَّمَاءِ وَهُوَ السَّمِيعُ الْعَلِيمُ<span class="times">3 مرات</span></p>
+        <button class="counter" aria-label="عدّاد الذكر"></button>
+      </article>
+      <article class="dhikr" data-count="3">
+        <p>رَضِيتُ بِاللَّهِ رَبًّا، وَبِالْإِسْلَامِ دِينًا، وَبِمُحَمَّدٍ صلى الله عليه وسلم نَبِيًّا<span class="times">3 مرات</span></p>
+        <button class="counter" aria-label="عدّاد الذكر"></button>
+      </article>
+      <article class="dhikr" data-count="7">
+        <p>حَسْبِيَ اللَّهُ لَا إِلَهَ إِلَّا هُوَ عَلَيْهِ تَوَكَّلْتُ وَهُوَ رَبُّ الْعَرْشِ الْعَظِيمِ<span class="times">7 مرات</span></p>
+        <button class="counter" aria-label="عدّاد الذكر"></button>
+      </article>
+      <article class="dhikr" data-count="3">
+        <p>أَعُوذُ بِكَلِمَاتِ اللَّهِ التَّامَّاتِ مِنْ شَرِّ مَا خَلَقَ<span class="times">3 مرات</span></p>
+        <button class="counter" aria-label="عدّاد الذكر"></button>
+      </article>
+      <article class="dhikr" data-count="100">
+        <p>سُبْحَانَ اللَّهِ وَبِحَمْدِهِ<span class="times">100 مرة</span></p>
+        <button class="counter" aria-label="عدّاد الذكر"></button>
+      </article>
+    </section>
+
+    <section id="prayer" class="panel">
+      <article class="dhikr" data-count="3">
+        <p>أَسْتَغْفِرُ اللَّهَ<span class="times">3 مرات</span></p>
+        <button class="counter" aria-label="عدّاد الذكر"></button>
+      </article>
+      <article class="dhikr" data-count="33">
+        <p>سُبْحَانَ اللَّهِ<span class="times">33 مرة</span></p>
+        <button class="counter" aria-label="عدّاد الذكر"></button>
+      </article>
+      <article class="dhikr" data-count="33">
+        <p>الْحَمْدُ لِلَّهِ<span class="times">33 مرة</span></p>
+        <button class="counter" aria-label="عدّاد الذكر"></button>
+      </article>
+      <article class="dhikr" data-count="33">
+        <p>اللَّهُ أَكْبَرُ<span class="times">33 مرة</span></p>
+        <button class="counter" aria-label="عدّاد الذكر"></button>
+      </article>
+    </section>
+  </main>
+
+  <div id="toast" class="toast" role="status"></div>
+  <script src="script.js"></script>
+</body>
+</html>
